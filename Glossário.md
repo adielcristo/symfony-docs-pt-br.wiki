@@ -1,0 +1,26 @@
+##  Glossário
+
+| Termo | Tradução |
+|----------------|----------|
+| action | ação |
+| autoloader | autoloader |
+| bundle | bundle |
+| controller | controller |
+| e.g. | ex. ou por exemplo |
+| deprecated | obsoleto ou desencorajado |
+| embedded | embutido |
+| event dispatcher | dispatcher de evento |
+| front controller | front controller |
+| i.e. | ou seja |
+| kernel | kernel |
+| layout | layout |
+| listener | listener |
+| package | pacote |
+| route | rota |
+| string | string |
+| template | template |
+| raw data | dados brutos |
+| render | renderizar |
+| rendering | renderização |
+| service container | container de serviço |
+| vendor | vendor |
