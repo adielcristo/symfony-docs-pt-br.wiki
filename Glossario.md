@@ -4,6 +4,7 @@
 |----------------|----------|
 | action | ação |
 | autoloader | autoloader |
+| autowiring | autowiring |
 | bundle | bundle |
 | controller | controller |
 | e.g. | ex. ou por exemplo |
@@ -23,4 +24,6 @@
 | render | renderizar |
 | rendering | renderização |
 | service container | container de serviço |
+| subscriber | subscriber |
+| tag | tag |
 | vendor | vendor |
