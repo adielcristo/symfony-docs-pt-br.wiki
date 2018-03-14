@@ -2,7 +2,7 @@
 
 | Termo | Tradução |
 |----------------|----------|
-| action | ação |
+| action | action |
 | autoloader | autoloader |
 | autowiring | autowiring |
 | bundle | bundle |
