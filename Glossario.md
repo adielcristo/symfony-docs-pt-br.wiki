@@ -30,3 +30,4 @@
 | tag | tag |
 | template | template |
 | vendor | vendor |
+| view | view |
