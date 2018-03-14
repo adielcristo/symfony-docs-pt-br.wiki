@@ -3,6 +3,7 @@
 | Termo | Tradução |
 |----------------|----------|
 | action | action |
+| application, app | aplicação |
 | autoloader | autoloader |
 | autowiring | autowiring |
 | bundle | bundle |
