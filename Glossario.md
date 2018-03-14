@@ -3,13 +3,14 @@
 | Termo | Tradução |
 |----------------|----------|
 | action | action |
-| application, app | aplicação |
+| app, application | aplicação |
 | autoloader | autoloader |
 | autowiring | autowiring |
 | bundle | bundle |
 | controller | controller |
-| e.g. | ex. ou por exemplo |
-| deprecated | obsoleto ou desencorajado |
+| data transformer | data transformer |
+| deprecated | obsoleto, desencorajado |
+| e.g. | ex., por exemplo |
 | embedded | embutido |
 | event dispatcher | dispatcher de evento |
 | front controller | front controller |
@@ -19,13 +20,13 @@
 | layout | layout |
 | listener | listener |
 | package | pacote |
-| route | rota |
-| string | string |
-| template | template |
 | raw data | dados brutos |
 | render | renderizar |
 | rendering | renderização |
+| route | rota |
 | service container | container de serviço |
+| string | string |
 | subscriber | subscriber |
 | tag | tag |
+| template | template |
 | vendor | vendor |
