@@ -12,6 +12,7 @@
 | deprecated | obsoleto, desencorajado |
 | e.g. | ex., por exemplo |
 | embedded | embutido |
+| encoder | encoder |
 | event dispatcher | dispatcher de evento |
 | front controller | front controller |
 | i.e. | ou seja |
