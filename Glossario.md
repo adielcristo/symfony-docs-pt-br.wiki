@@ -10,6 +10,7 @@
 | controller | controller |
 | data transformer | data transformer |
 | deprecated | obsoleto, desencorajado |
+| document root | document root |
 | e.g. | ex., por exemplo |
 | embedded | embutido |
 | encoder | encoder |
